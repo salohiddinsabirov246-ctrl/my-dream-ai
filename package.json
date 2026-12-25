@@ -1,0 +1,11 @@
+{
+  "name": "my-dream-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "My Dream AI — MERN ta'lim platformasi",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "start": "node dev.mjs",
+    "build": "npm --prefix frontend run build"
+  }
+}
