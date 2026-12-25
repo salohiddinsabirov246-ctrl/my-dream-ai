@@ -5,7 +5,7 @@
   "description": "My Dream AI — MERN ta'lim platformasi",
   "scripts": {
     "dev": "node dev.mjs",
-    "start": "node dev.mjs",
+    "start": "npm --prefix backend start",
     "build": "npm --prefix frontend run build"
   }
 }
